@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.engineerabdullahbinzafar/antigravity-robotics-plugin",
+  "title": "Antigravity ROS 2 Robotics Plugin & MCP Server",
+  "description": "Native Antigravity Plugin and MCP server for ROS 2 Humble/Iron with 3-tier command sandboxing, trajectory preview, PID auto-tuning, and real-time LiDAR radar dashboard.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/EngineerAbdullahBinZafar/antigravity-robotics-plugin",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/EngineerAbdullahBinZafar/antigravity-robotics-plugin"
+}
